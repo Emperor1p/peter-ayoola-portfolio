@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peter Adewale Ayoola | Full-Stack Developer and AI Automation Engineer</title>
+<meta name="description" content="Full-stack developer and AI automation engineer in Ibadan, Nigeria. Available for remote work.">
+<meta name="theme-color" content="#0f0833">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peter Adewale Ayoola">
+<meta property="og:description" content="Full-stack developer and AI automation engineer in Ibadan, Nigeria. Available for remote work.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..900&display=swap">
+<style>
+:root{color-scheme:light;--navy:#0f0833;--navy2:#1c1350;--v:#6426e0;--v2:#7d3cf5;--ink:#130a3a;--mut:#56507a;--lav:#f3effe;--line:#d5cbf2;--soft:#cfc8ea;--pale:#c4a8ff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Figtree,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:clamp(32px,4.3vw,52px)}h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.2}
+p{max-width:62ch;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--v2);outline-offset:3px}.dark :focus-visible,header :focus-visible,.say :focus-visible{outline-color:var(--pale)}
+[hidden]{display:none!important}
+.band{padding:clamp(64px,8vw,116px) max(5vw,18px)}.in{max-width:1240px;margin-inline:auto}
+.dark,.say{background:var(--navy);color:#fff}.lav{background:var(--lav)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut);margin-top:16px}.dark .lead{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:0;border-radius:999px;background:var(--v);color:#fff;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px);background:var(--v2)}.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}.btn.line:hover{background:#7d3cf522}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+header{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff}
+header>div{display:flex;align-items:center;gap:20px;min-height:68px;max-width:calc(1240px + 10vw);margin:auto;padding-inline:max(5vw,18px)}
+header .me{font-weight:800;font-size:20px;letter-spacing:-.02em;margin-right:auto;white-space:nowrap;text-decoration:none}
+nav{display:flex;gap:4px;align-items:center}
+nav a{padding:9px 14px;min-height:42px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;text-decoration:none;color:var(--soft);transition:background .25s,color .25s}
+nav a:hover{background:var(--navy2);color:#fff}nav a[aria-current]{background:var(--v2);color:#fff}
+header .hire{min-height:42px;padding:0 20px;background:#fff;color:var(--ink);font-size:15px;white-space:nowrap}header .hire:hover{background:var(--pale)}
+#bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--v2);transform-origin:0 0;transform:scaleX(0)}
+
+.hero{position:relative;overflow:hidden;padding-block:clamp(28px,3.5vw,52px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,76px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,88px);line-height:.98;letter-spacing:-.04em}
+.rot{font-size:clamp(21px,2.3vw,30px);font-weight:700;margin:22px 0 14px;line-height:1.25}.rot span{display:inline-block;color:var(--pale)}
+.hero .txt>p:not(.rot){color:var(--soft);font-size:18px}.hero .cta{margin-top:30px}
+.pic{position:relative}.pic .f{position:relative;overflow:hidden;border-radius:26px;background:#5a1fd1;aspect-ratio:77/90;max-height:min(74vh,690px);margin-inline:auto}
+.pic .f i{position:absolute;top:-10%;height:120%;width:26%;left:-4%;background:var(--navy2);transform:skewX(-20deg)}.pic .f i+i{left:30%;width:7%}.pic .f i+i+i{left:78%;width:60%;background:var(--v2)}
+.pic img{position:absolute;left:0;bottom:0;width:100%;height:97%;object-fit:contain;object-position:50% 100%}
+.toast{position:absolute;left:-26px;bottom:34px;background:#fff;color:var(--ink);border-radius:16px;padding:13px 18px;box-shadow:0 14px 40px #0f083370;min-width:218px;font-size:15px;line-height:1.35}
+.toast b{display:block}.toast span{color:var(--mut)}
+
+.tick{background:var(--v);color:#fff;overflow:hidden;padding:17px 0;font-weight:700;font-size:18px}.tick div{display:flex;width:max-content}.tick span{padding-inline:22px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px}.stats b{display:block;font-size:clamp(34px,4.2vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1.05;color:var(--v);white-space:nowrap}.stats li{font-weight:500;line-height:1.4}
+
+.shot{display:block;position:relative;width:100%;padding:0;border:0;border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:var(--navy);container-type:size;cursor:zoom-in;box-shadow:0 20px 50px #0f083326;transition:box-shadow .3s,transform .3s}
+.shot:hover{transform:translateY(-6px);box-shadow:0 30px 70px #0f083340}.shot img{width:100%;height:auto;min-height:100cqh;object-fit:cover;object-position:top}
+.shot em{position:absolute;right:14px;bottom:14px;background:#0f0833e0;color:#fff;border-radius:999px;font-style:normal;font-weight:600;font-size:14px;padding:7px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips>*{border:0;background:var(--lav);color:var(--ink);border-radius:999px;padding:6px 13px;font-size:14.5px;font-weight:600;line-height:1.45}.lav .chips>*{background:#fff}
+.go{display:flex;flex-wrap:wrap;gap:0 24px}.go a{font-weight:700;color:var(--v);padding:9px 0}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 18px}.tabs button{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--lav);font-weight:700;transition:background .25s,color .25s}.lav .tabs button{background:#fff}.tabs [aria-selected=true],.tabs [aria-pressed=true]{background:var(--v)!important;color:#fff}
+.emp{position:relative}.emp .ph{position:absolute;right:26px;bottom:-44px;width:19%;border:8px solid #0d0119;border-radius:30px;box-shadow:0 20px 50px #0f083366}
+.cap{font-size:15px;color:var(--mut);margin:20px 0 0;max-width:72%}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 44px;margin:52px 0 28px}.three p{margin-top:8px;color:var(--mut)}
+
+.pj{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(48px,6vw,84px)}
+.pj:nth-child(even)>:first-child{order:2}.pj:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.75fr)}
+.pj h3{font-size:clamp(25px,2.7vw,36px)}.pj p{margin:12px 0 18px;color:var(--mut)}.pj .kind{font-weight:700;color:var(--v);font-size:15px;margin:0 0 6px}.pj .go{margin-top:12px}
+.all{margin-top:64px;text-align:center}
+.panel{border-radius:18px;background:linear-gradient(110deg,var(--navy) 0 16%,#24176b 16% 24%,var(--navy) 24% 30%,#5a1fd1 30% 74%,#7d3cf5 74%);color:#fff;aspect-ratio:16/10;display:grid;place-content:center;gap:0;padding:20px;overflow:hidden;box-shadow:0 20px 50px #0f083326}
+.fl{display:grid;gap:clamp(8px,1.3vw,18px);width:min(400px,62vw)}.fl li{position:relative;background:var(--navy);border-radius:12px;padding:clamp(8px,1.35vw,19px) 20px;font-weight:700;font-size:clamp(15px,1.35vw,19px);text-align:center;line-height:1.3}
+.panel li+li::before{content:"";position:absolute;left:50%;top:calc(-1*clamp(8px,1.3vw,18px));width:3px;margin-left:-1px;height:clamp(8px,1.3vw,18px);background:#fff}.row .fl{width:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.row .fl li{display:grid;place-content:center;min-height:78px;padding:10px;font-size:15.5px;background:#2a1f66}
+
+.au{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,76px);align-items:center}
+.demo{background:var(--lav);color:var(--ink);border-radius:22px;padding:22px;min-height:432px;display:flex;flex-direction:column;gap:14px}
+.demo>div:first-child{display:flex;justify-content:space-between;gap:4px 10px;align-items:baseline;flex-wrap:wrap}.demo strong{font-weight:800;font-size:19px}.demo small{font-size:14px;color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:14px;font-weight:600;line-height:1.25;color:#6b6590}.steps i{display:block;height:7px;border-radius:4px;background:#dcd3f5;margin-bottom:7px;transition:background .4s}.steps .on{color:var(--ink)}.steps .on i{background:var(--v)}.steps .now{font-weight:800}
+#body{display:grid;gap:10px;flex:1;align-content:start}.msg{background:#fff;border-radius:14px;padding:13px 16px;font-size:16px;line-height:1.45}.msg b{display:block;font-size:14px;margin-bottom:3px}.msg.ai{background:var(--navy);color:#fff;min-height:116px}
+.demo .bt{display:flex;flex-wrap:wrap;gap:8px;min-height:48px}.bt button{min-height:48px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:none;font-weight:700;font-size:16px}.bt .ok{background:var(--v);border-color:var(--v);color:#fff;flex:1}
+.crm{display:grid;gap:8px}.crm li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;background:#fff;border-radius:14px;padding:12px 16px;align-items:center}.crm em{font-style:normal;font-weight:700;font-size:14px;padding:4px 12px;border-radius:99px;background:#e8e0fc}.crm .new em{background:var(--v);color:#fff}.crm span{font-size:14.5px;color:var(--mut)}
+.jobs{margin-top:clamp(44px,5vw,68px);display:grid;gap:16px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px 44px;align-items:center;background:var(--navy2);border-radius:20px;padding:clamp(22px,2.6vw,34px);transition:transform .3s}.row:hover{transform:translateX(6px)}.row p{color:var(--soft);margin:8px 0 14px}.dark .chips>*{background:#2a1f66;color:#e5dcff}
+
+.xp{margin-top:36px}.xp li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}.xp li>b{font-size:18px;color:var(--v)}.xp p{color:var(--mut);margin-top:6px}.xp .tech{color:var(--ink);font-weight:600}
+.split{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:end}
+.st{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.st>div{background:#fff;border-radius:20px;padding:26px;transition:transform .3s,box-shadow .3s}.st>div:hover{transform:translateY(-6px);box-shadow:0 18px 44px #0f083318}.st h3{margin-bottom:16px}
+.lav .st .chips>*{background:var(--lav);min-height:40px;padding:8px 14px;font-size:15px}.st button{transition:background .2s,color .2s}.lav .st button{box-shadow:inset 0 0 0 1.5px #b9a4ee}.lav .st button:hover{background:var(--v);color:#fff}.st+p{color:var(--mut);margin-top:22px}
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,92px);align-items:center}.ab img{border-radius:22px;width:100%}.ab p{font-size:19px;margin:20px 0 0;color:var(--mut)}.ab .cta{margin-top:30px}
+
+.say .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(36px,6vw,88px)}.say .in>div>p{margin:18px 0 26px;color:var(--soft)}
+.ways li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:54px;border-top:1px solid #362c6b}.ways b{color:var(--soft);font-weight:500;font-size:16px}.ways a{font-weight:700;padding:10px 0;overflow-wrap:anywhere;transition:color .2s}.ways a:hover{color:var(--pale)}.ways button{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#2a1f66;color:#fff;font-weight:700;font-size:15px}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,38px);display:grid;gap:8px}form h3{margin-bottom:8px}label{font-weight:700;font-size:15px;margin-top:6px}
+input,select,textarea{width:100%;min-height:50px;padding:12px 15px;border:1.5px solid #a99fd0;border-radius:12px;background:#fff;color:var(--ink);font-family:inherit;font-size:16px;color-scheme:light}textarea{resize:vertical}form .cta{margin-top:14px}form small{font-size:14px;color:var(--mut);margin-top:4px}
+footer{background:var(--navy);color:var(--soft);padding:0 max(5vw,18px) 34px;font-size:15px}footer .in{border-top:1px solid #362c6b;padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+dialog{width:min(980px,94vw);max-height:90vh;padding:0;border:0;border-radius:18px;background:#fff;color:var(--ink);overflow:auto}dialog::backdrop{background:#0d0119d9}.bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px;background:#fff}dialog img{width:100%;border-top:1px solid var(--line)}
+
+@media(prefers-reduced-motion:no-preference){
+ .hero .txt>*{animation:up .8s both cubic-bezier(.2,.8,.2,1)}.hero .txt>:nth-child(2){animation-delay:.1s}.hero .txt>:nth-child(3){animation-delay:.2s}.hero .txt>:nth-child(4){animation-delay:.3s}
+ .pic img{animation:rise 1s both .15s cubic-bezier(.2,.8,.2,1)}.pic .f i{animation:drift 9s ease-in-out infinite alternate}.pic .f i+i{animation-duration:7s;animation-direction:alternate-reverse}.pic .f i+i+i{animation-duration:11s}
+ .toast{animation:bob 5s ease-in-out infinite}.swap{animation:swap .5s cubic-bezier(.2,.9,.3,1)}
+ .tick div{animation:tick 42s linear infinite}.tick:hover div{animation-play-state:paused}
+ .row .fl li{animation:glow 4.8s infinite}.panel .fl li{animation:glow2 4.8s step-end infinite}.jobs .fl li:nth-child(2),.panel .fl li:nth-child(2){animation-delay:1.2s}.jobs .fl li:nth-child(3),.panel .fl li:nth-child(3){animation-delay:2.4s}.jobs .fl li:nth-child(4),.panel .fl li:nth-child(4){animation-delay:3.6s}
+ .rv{opacity:0;transform:translateY(46px)}.rv.see{opacity:1;transform:none;transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1)}
+ .shot.tall img{transition:transform 1.2s ease}.shot.tall:hover img,.shot.tall:focus-visible img,.shot.tall.auto img{transform:translateY(calc(-100% + 100cqh));transition:transform 11s linear}
+ @keyframes up{from{opacity:0;transform:translateY(34px)}}@keyframes rise{from{opacity:0;transform:translateY(80px)}}@keyframes drift{to{translate:46px 0}}@keyframes bob{50%{transform:translateY(-10px)}}@keyframes swap{from{opacity:0;transform:translateY(16px)}}@keyframes tick{to{transform:translateX(-50%)}}@keyframes glow2{0%{background:#fff;color:#130a3a}25%,100%{background:#0f0833;color:#fff}}@keyframes glow{0%,26%,100%{background:#2a1f66;transform:none}8%,18%{background:var(--v2);transform:scale(1.05)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}header>div{flex-wrap:wrap;gap:0 12px;padding-block:10px 8px}nav{order:3;width:100%;overflow-x:auto;scrollbar-width:none;padding-top:8px;margin-inline:-4px}nav a{flex:none}html{scroll-padding-top:126px}.st{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .au,.pj,.pj:nth-child(even),.row,.say .in{grid-template-columns:minmax(0,1fr)}.pj:nth-child(even)>:first-child{order:0}.pj{gap:22px}}
+@media(max-width:640px){.bar{padding:8px 12px}.bar b{white-space:nowrap}.bar .cta{flex-wrap:nowrap;gap:8px}.bar .btn{min-height:44px;padding:0 15px;font-size:15px;white-space:nowrap}body{font-size:16.5px}.hero .in,.three,.ab,.st{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.toast{left:10px;bottom:14px}.emp .ph{width:27%;border-width:4px;border-radius:16px;right:10px;bottom:-36px}.cap{max-width:66%}
+ .row .fl{grid-template-columns:repeat(2,minmax(0,1fr))}.xp li{grid-template-columns:minmax(0,1fr)}.ways li{grid-template-columns:84px minmax(0,1fr);gap:0 8px}.ways a{font-size:16px}.ways button{grid-column:2;justify-self:start;margin-bottom:10px}.shot em{display:none}.pic .f{max-height:none}}
+</style></head><body>
+<header><div><a class="me" href="#home">Peter Ayoola</a>
+<nav aria-label="Main" id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#automation">Automation</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#about">About</a></nav>
+<a class="btn hire" href="#contact">Hire me</a></div><div id="bar" style="min-height:0;padding:0;max-width:none"></div></header>
+
+<main>
+<div id="v-home">
+<section class="hero dark band" id="home" data-nav="home"><div class="in">
+ <div class="txt"><h1>Peter Adewale Ayoola</h1>
+  <p class="rot">I build <span id="rot">web apps</span></p>
+  <p>Full-stack developer and AI automation engineer. I take products from the first idea to launch, and take the repeat work off your team.</p>
+  <div class="cta"><a class="btn" href="#projects">See all projects</a><button class="btn line" data-cv>View my CV</button></div></div>
+ <div class="pic"><div class="f"><i></i><i></i><i></i><img src="img/peter.webp" width="770" height="960" alt="Peter Adewale Ayoola in a black jacket, white shirt and tie"></div><div class="toast" aria-hidden="true"><div id="toast"><b>AI draft ready</b><span>Waiting for approval</span></div></div></div>
+</div></section>
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+<section class="band" style="padding-block:clamp(40px,5vw,64px)" aria-label="At a glance"><ul class="stats in">
+ <li><b data-n="4.77" data-a=" / 5.00">4.77 / 5.00</b>First Class Honours in Software Engineering, 2025</li>
+ <li><b data-n="22" data-a=" of 22">22 of 22</b>acceptance checks passed, first milestone of a US clinic system</li>
+ <li><b data-n="40" data-a="+">40+</b>live automations a client keeps me on to maintain</li>
+ <li><b>Since 2024</b>building for clients, on top of a full-stack internship</li></ul></section>
+
+<section class="band lav" id="work" data-nav="work"><div class="in">
+ <h2>Emperor runs a whole sales team from one app</h2><p class="lead">Tasks, orders, daily check-ins, chat and meetings live in one place. Emperor works out every person’s rank as numbers come in, and chases the people who went quiet.</p>
+ <div class="tabs" role="tablist" aria-label="Emperor screens" id="tabs"><button role="tab" id="t0" aria-controls="desk" aria-selected="true" data-s="e_dash" data-c="The day, the month and the team at a glance.">Dashboard</button><button role="tab" id="t1" aria-controls="desk" aria-selected="false" tabindex="-1" data-s="e_team" data-c="Totals roll up through every level of the team.">Organisation</button><button role="tab" id="t2" aria-controls="desk" aria-selected="false" tabindex="-1" data-s="e_act" data-c="Who missed today’s check-in, and who has gone quiet.">Activity</button><button role="tab" id="t3" aria-controls="desk" aria-selected="false" tabindex="-1" data-s="e_orders" data-c="Personal and team totals, by week or month.">Orders</button></div>
+ <div class="emp" id="desk" role="tabpanel" aria-labelledby="t0"><button class="shot" id="shotb" data-z="img/e_dash.webp" data-t="Emperor"><img id="shot" src="img/e_dash.webp" width="1400" height="875" alt="Emperor dashboard"></button><img class="ph" src="img/e_phone.webp" width="780" height="1600" alt="Emperor on a phone"></div>
+ <p class="cap"><span id="cap">The day, the month and the team at a glance.</span> Design prototype screens with sample people.</p>
+ <div class="three"><div><h3>Private by design</h3><p>You see yourself and everyone below you, never sideways. The database enforces it with row-level security.</p></div><div><h3>It does the chasing</h3><p>Every night at 9 PM Lagos time a scheduled job finds missed check-ins and sends notices.</p></div><div><h3>Built for every day</h3><p>Live chat, meetings and tasks, with Google sign-in. It installs on a phone like any other app.</p></div></div>
+ <div class="chips" style="margin-bottom:26px"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span></div>
+ <div class="cta"><a class="btn" href="https://emperor-team.vercel.app">Open the live app</a><a class="btn line" href="https://github.com/Emperor1p/EmperorTeam">Code on GitHub</a></div>
+</div></section>
+
+<section class="band" data-nav="work"><div class="in"><h2>Selected web projects</h2><p class="lead">Hover over a picture to scroll through the site, or press it to see it full size.</p><div id="sel"></div><div class="all"><a class="btn" href="#projects">See all projects</a></div></div></section>
+
+<section class="band dark" id="automation" data-nav="automation"><div class="in">
+ <div class="au"><div><h2>Automation that waits for a human yes</h2><p class="lead">The software does the copying, sorting and first drafts. Before a customer reads it, a person approves it. Try it: press Approve and watch the CRM update.</p></div>
+ <div class="demo" id="demo"><div><strong>Lead follow-up</strong><small>Demo with sample leads and prepared replies</small></div><ul class="steps" id="steps"></ul><div id="body"></div><div class="bt" id="btns"></div></div></div>
+ <ul class="jobs" id="jobs"></ul>
+</div></section>
+
+<section class="band" id="experience" data-nav="experience"><div class="in"><div class="split"><h2>Experience</h2><button class="btn" data-cv>View my CV</button></div><ol class="xp">
+  <li><b>2024 to present</b><div><h3>Full-Stack Developer and AI Automation Engineer</h3><p class="tech">Freelance, remote</p><p>Building web apps and automations for clients in healthcare, real estate, education and sports.</p></div></li>
+  <li><b>April to October 2024</b><div><h3>Full-Stack Developer Intern</h3><p class="tech">Alusoft Technologies Ltd (ALUSOFT NG), Nigeria</p><p>Built and maintained front-end and back-end features for web applications with a development team, using React, Node.js, Express, REST APIs and SQL databases.</p></div></li>
+  <li><b>2021 to 2025</b><div><h3>B.Sc. Software Engineering, First Class Honours</h3><p class="tech">First Technical University, Ibadan</p><p>Graduated with a CGPA of 4.77 out of 5.00.</p></div></li>
+  <li><b>In progress</b><div><h3>Certifications</h3><p>Meta Front-End Developer Professional Certificate, Make Academy Foundation and Advanced, and n8n Course Levels 1 and 2.</p></div></li>
+ </ol></div></section>
+
+<section class="band lav" id="stack" data-nav="stack"><div class="in"><h2>My stack</h2><p class="lead">Press an outlined tool to see the projects I used it on.</p><div class="st" id="st"></div></div></section>
+
+<section class="band" id="about" data-nav="about"><div class="in ab"><img src="img/photo.webp" width="810" height="1080" loading="lazy" alt="Peter Ayoola standing in a corridor in a black jacket, white shirt and tie"><div><h2>First Class engineer who ships</h2><p>I’m a software engineer in Ibadan, Nigeria. I like the part of a project where a messy daily routine turns into one clear screen.</p><p>I work across the whole job: understanding the problem, designing the data, building the interface, and staying until people are using it.</p><div class="cta"><a class="btn" href="#contact">Work with me</a></div></div></div></section>
+<section class="say band" data-nav="contact" id="contact"><div class="in">
+ <div><h2>Let’s work together</h2>
+  <p>Hiring for a role, or need an app or automation built? I’m in Ibadan, Nigeria (UTC+1) and available for remote work.</p>
+  <ul class="ways">
+   <li><b>Email</b><a href="mailto:emperorpeter733@gmail.com">emperorpeter733@gmail.com</a><button id="copy">Copy</button></li>
+   <li><b>Phone</b><a href="tel:+2348051730626">+234 805 173 0626</a></li>
+   <li><b>WhatsApp</b><a href="https://wa.me/2348051730626">Message me on WhatsApp</a></li>
+   <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/peter-ayoola-b582a8232/">Peter Ayoola</a></li>
+   <li><b>GitHub</b><a href="https://github.com/Emperor1p">Emperor1p</a></li>
+   <li><b>Instagram</b><a href="https://www.instagram.com/ayoolapeteradewale">@ayoolapeteradewale</a></li>
+   <li><b>Facebook</b><a href="https://www.facebook.com/profile.php?id=100091847451771">Facebook profile</a></li>
+  </ul></div>
+ <form id="form">
+  <h3>Send me a message</h3>
+  <label for="f-name">Your name</label><input id="f-name" autocomplete="name">
+  <label for="f-need">What is it about?</label><select id="f-need"><option>A job opportunity</option><option>A web or mobile app</option><option>An AI automation</option><option>A website</option><option>Something else</option></select>
+  <label for="f-msg">Message</label><textarea id="f-msg" rows="5"></textarea>
+  <div class="cta"><a class="btn" id="gm" href="https://mail.google.com/mail/?view=cm&to=emperorpeter733@gmail.com">Continue in Gmail</a><a class="btn line" id="wa" href="https://wa.me/2348051730626">Continue in WhatsApp</a></div>
+  <small>This opens your message ready to send. Nothing is sent until you press send there.</small>
+ </form>
+</div></section></div>
+
+<div id="v-projects" hidden><section class="band dark" style="padding-block:clamp(44px,5vw,72px)"><div class="in"><h1 style="font-size:clamp(40px,5.6vw,72px)">Projects</h1><p class="lead">Apps, websites and automations, each with the stack behind it.</p></div></section>
+<section class="band" style="padding-top:20px"><div class="in"><div class="tabs" id="kinds" role="group" aria-label="Filter projects"></div><p id="count" aria-live="polite" style="color:var(--mut)"></p><div id="list"></div></div></section>
+<section class="band dark"><div class="in split"><h2>Have a project like these?</h2><a class="btn" href="#contact">Contact me</a></div></section></div>
+</main>
+<dialog id="cv" aria-label="Curriculum vitae"><div class="bar"><b>My CV</b><span class="cta"><a class="btn" href="Peter-Ayoola-CV.pdf" download>Download PDF</a><button class="btn line" id="cvx">Close</button></span></div><img src="img/cv1.webp" loading="lazy" alt="CV page 1: summary, contact, experience and technical skills"><img src="img/cv2.webp" loading="lazy" alt="CV page 2: internship, projects, education and certifications"></dialog>
+<dialog id="zoom" aria-labelledby="zt"><div class="bar"><b id="zt"></b><button class="btn" id="zx">Close</button></div><img id="zi" src="data:," alt=""></dialog>
+<footer><div class="in"><span>Peter Adewale Ayoola</span><a href="#home">Back to top</a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),A=(q,r=document)=>[...r.querySelectorAll(q)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,G='https://github.com/Emperor1p/';
+/* PROJECTS: add a new one by copying a block. img = screenshot, tall = full-length page, flow = automation steps */
+const P=[
+{n:'Emperor Team Tracker',k:'App',d:'Runs a sales team’s tasks, orders, check-ins, chat and meetings, with access rules enforced in the database. The live app opens at its sign-in page.',t:['Next.js','TypeScript','Tailwind CSS','Supabase','PostgreSQL','Vercel'],img:'e_dash',live:'https://emperor-team.vercel.app',gh:G+'EmperorTeam'},
+{n:'Clinic scheduling system',k:'Automation',d:'Books patients and works to prevent no-shows for a US clinic, with secure dashboards for staff and the owner. Passed all 22 acceptance checks in its first milestone.',t:['GoHighLevel','Supabase','Make.com','Vercel'],flow:['GoHighLevel','Make.com','Supabase','Staff dashboard'],job:1},
+{n:'Nursing exam platform',k:'App',d:'Courses, timed exams and weekly question sets for NCLEX students. Students and instructors each get their own dashboard.',t:['Next.js','TypeScript','Tailwind CSS','Supabase','PostgreSQL','Vercel'],img:'ncl_full',tall:1,live:'https://nclexkeyswebsite.vercel.app',gh:G+'nclexkeysschool',sel:1},
+{n:'GetGoWV',k:'Website',d:'An eight-page site for a West Virginia inventor and artist: three product pages, an artwork gallery with video, his story, and a contact form where visitors choose a topic.',t:['HTML','CSS','JavaScript','PHP'],img:'getgowv_full',tall:1,live:'https://getgowv.com/',sel:1},
+{n:'AI email replies for vehicle sales',k:'Automation',d:'AI drafts each reply and a staff member approves it before it goes out. The client then kept me on to maintain more than 40 automations.',t:['OpenAI API','ActiveCampaign','Zoho'],flow:['Email arrives','AI drafts','Staff approve','CRM updated'],job:1},
+{n:'Jennie Dance Crew',k:'Website',d:'A five-page site for a dance-video creative, with an in-page video player, animated service mock-ups and a soundtrack visitors can switch on.',t:['HTML','CSS','JavaScript','Vercel'],img:'jennie_full',tall:1,live:'https://jenniedancecrew.vercel.app',gh:G+'jennie-dance-crew',sel:1},
+{n:'Golf platform approvals',k:'Automation',d:'Workflows that carry instructors, events, communities, tips and news posts through admin approval. Live since October 2026.',t:['n8n'],flow:['Submission','n8n','Admin decides','Post handled'],job:1},
+{n:'Jazzy',k:'Website',d:'A site for a music-campaign studio, including sample release emails and artist landing pages a visitor can open and explore.',t:['HTML','CSS','JavaScript','Vercel'],img:'jazzy_full',tall:1,live:'https://jazzywebsite.vercel.app',gh:G+'Jazzywebsite',sel:1},
+{n:'Music school CRM sync',k:'Automation',d:'Two CRMs kept matching in both directions, including the custom fields their built-in integration missed.',t:['HubSpot','Monday.com','Zapier'],flow:['HubSpot','Fields matched','Monday.com','Both agree'],job:1},
+{n:'Inventory management system',k:'App',d:'My final-year project. Staff scan a barcode or QR code to find or sell a product. Admins manage stock, staff and transactions, with charts, activity logs and chat.',t:['React','Node.js','Express','MySQL','Socket.IO'],img:'inv',sel:1},
+{n:'CRM tools for AI assistants',k:'Automation',d:'Custom MCP servers for GoHighLevel and HubSpot, so an AI assistant can read and update CRM data through each platform’s API.',t:['MCP servers','GoHighLevel','HubSpot','REST APIs'],flow:['You ask','AI assistant','MCP server','CRM updated']},
+{n:'Camera control dashboard',k:'App',d:'A prototype control room for GoPro cameras: live preview, recording, frame rate settings, a video library, and a streaming page for YouTube and Twitch.',t:['React','Material UI','Node.js','Socket.IO'],img:'goprocam',gh:G+'gopro'},
+{n:'Outbound AI voice agent',k:'Automation',d:'An AI caller that rings leads, follows a script and works out who is worth a follow-up.',t:['Vapi','AI agents'],flow:['Lead list','AI calls','Script followed','Lead qualified']},
+{n:'Online voting system',k:'App',d:'Admins set up elections, posts and candidates. Voters register, sign in, cast a vote and see the results.',t:['React','Tailwind CSS'],img:'vote',gh:G+'VotingSystem'},
+{n:'WhatsApp replies restored',k:'Automation',d:'Found and fixed a broken webhook on a client’s own n8n server, bringing automated replies and the workflows behind them back.',t:['WhatsApp Cloud API','n8n','Webhooks'],flow:['WhatsApp','Webhook','n8n','Reply sent']}];
+const S={Languages:['JavaScript','TypeScript','Python','SQL','HTML','CSS'],'Front end':['React','Next.js','Vue.js','Tailwind CSS','Material UI'],'Back end':['Node.js','Express','PHP','REST APIs','Webhooks','Socket.IO'],'Data and cloud':['Supabase','PostgreSQL','MySQL','AWS','Vercel','Git'],AI:['OpenAI API','Claude API','AI agents','Vapi','MCP servers'],Automation:['n8n','Make.com','Zapier','GoHighLevel','HubSpot','Monday.com','ActiveCampaign','Zoho','WhatsApp Cloud API']};
+const fl=p=>`<ol class="fl">${p.flow.map(x=>`<li>${x}</li>`).join('')}</ol>`,chips=p=>`<div class="chips">${p.t.map(x=>`<span>${x}</span>`).join('')}</div>`;
+const card=p=>`<article class="pj">${p.img?`<button class="shot ${p.tall?'tall':''}" data-z="img/${p.img}.webp" data-t="${p.n}" aria-label="See ${p.n} full size"><img src="img/${p.img}.webp" loading="lazy" alt="${p.n} screenshot"><em>View full size</em></button>`:`<div class="panel">${fl(p)}</div>`}
+<div><p class="kind">${p.k}</p><h3>${p.n}</h3><p>${p.d}</p>${chips(p)}${p.live||p.gh?`<div class="go">${p.live?`<a href="${p.live}" aria-label="${p.n}: live site">Live site</a>`:''}${p.gh?`<a href="${p.gh}" aria-label="${p.n}: GitHub">GitHub</a>`:''}</div>`:''}</div></article>`;
+$('sel').innerHTML=P.filter(p=>p.sel).map(card).join('');
+$('jobs').innerHTML=P.filter(p=>p.job).map(p=>`<li class="row"><div><h3>${p.n}</h3><p>${p.d}</p>${chips(p)}</div>${fl(p)}</li>`).join('');
+$('st').innerHTML=Object.entries(S).map(([k,v])=>`<div><h3>${k}</h3><div class="chips">${v.map(x=>P.some(p=>p.t.includes(x))?`<button data-tool="${x}">${x}</button>`:`<span>${x}</span>`).join('')}</div></div>`).join('');
+const T0=['React','Next.js','TypeScript','Node.js','Supabase','PostgreSQL','Python','OpenAI API','Claude API','n8n','Make.com','GoHighLevel','HubSpot','Zapier','Vapi','AWS','Vercel'];$('tick').innerHTML=[...T0,...T0].map(x=>`<span>${x}</span>`).join('');
+
+/* scroll reveal, only when motion is welcome */
+const ro=calm||!('IntersectionObserver' in window)?null:new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('see');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+const reveal=r=>ro&&A('h2,.lead,.stats li,.emp,.three>div,.pj,.demo,.row,.xp>li,.st>div,.ab>*,.ways,form',r).forEach(e=>{if(!e.classList.contains('rv')&&!(e.offsetParent&&e.getBoundingClientRect().top<innerHeight)){e.classList.add('rv');ro.observe(e)}});
+/* touch screens have no hover: scroll the page pictures when they are in view */
+const po=calm||matchMedia('(hover:hover)').matches||!ro?null:new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('auto',e.isIntersecting)),{threshold:.9});
+const pan=r=>po&&A('.shot.tall',r).forEach(e=>po.observe(e));
+
+/* projects page */
+let kind='All',tool='';
+function list(){
+ const v=P.filter(p=>(kind==='All'||p.k===kind)&&(!tool||p.t.includes(tool)));
+ $('kinds').innerHTML=[['All','All'],['App','Apps'],['Website','Websites'],['Automation','Automations']].map(([a,b])=>`<button id="k-${a}" data-k="${a}" aria-pressed="${kind===a&&!tool}">${b}</button>`).join('')+(tool?`<button data-k="All" aria-pressed="true">Using ${tool}, clear</button>`:'');
+ $('count').textContent=`${v.length} project${v.length===1?'':'s'}`;$('list').innerHTML=v.map(card).join('');reveal($('list'));pan($('list'));
+}
+$('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;tool='';list();$('k-'+kind).focus({preventScroll:true})});
+$('st').addEventListener('click',e=>{const b=e.target.closest('[data-tool]');if(!b)return;tool=b.dataset.tool;kind='All';list();location.hash='projects'});
+
+/* two views on one page: home and #projects */
+const N=A('#nav a');let cur='';
+function mark(k){if(k===cur)return;cur=k;N.forEach(a=>{if(a.hash==='#'+k){a.setAttribute('aria-current','true');const n=$('nav');n.scrollTo({left:a.offsetLeft-n.offsetLeft-60,behavior:calm?'auto':'smooth'})}else a.removeAttribute('aria-current')})}
+function spy(){
+ const h=document.documentElement;$('bar').style.transform=`scaleX(${scrollY/Math.max(1,h.scrollHeight-innerHeight)})`;
+ if(!$('v-projects').hidden)return mark('projects');
+ let k='home';A('#v-home [data-nav]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=s.dataset.nav});mark(k);
+}
+function route(){
+ const id=location.hash.slice(1),pr=id==='projects',was=!$('v-projects').hidden;
+ $('v-projects').hidden=!pr;$('v-home').hidden=pr;
+ if(pr)scrollTo({top:0,behavior:'instant'});else if(was)($(id)||$('home')).scrollIntoView({behavior:'instant'});
+ spy();
+}
+addEventListener('hashchange',route);addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();if(a.hash==='#projects'){kind='All';tool='';list();scrollTo({top:0})}else $(a.hash.slice(1))?.scrollIntoView()}});
+$('home').style.scrollMarginTop='200px';list();route();reveal($('v-home'));pan($('v-home'));
+
+/* dialogs */
+A('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+A('[data-cv]').forEach(b=>b.addEventListener('click',()=>$('cv').showModal()));$('cvx').addEventListener('click',()=>$('cv').close());$('zx').addEventListener('click',()=>$('zoom').close());
+document.addEventListener('click',e=>{const b=e.target.closest('[data-z]');if(!b)return;$('zi').src=b.dataset.z;$('zi').alt=b.dataset.t+' full size';$('zt').textContent=b.dataset.t;$('zoom').showModal();$('zoom').scrollTop=0});
+
+/* Emperor tabs */
+const T=A('#tabs button');
+function pick(t){T.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});const u=`img/${t.dataset.s}.webp`;$('shot').src=u;$('shotb').dataset.z=u;$('shot').alt='Emperor '+t.textContent.toLowerCase()+' screen';$('cap').textContent=t.dataset.c;$('desk').setAttribute('aria-labelledby',t.id);$('shot').classList.remove('swap');void $('shot').offsetWidth;$('shot').classList.add('swap')}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b)});
+$('tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const n=T[(T.indexOf(document.activeElement)+d+T.length)%T.length];n.focus();pick(n)});
+
+/* moving words, status card, counting numbers */
+if(!calm){
+ const swap=(el,h)=>{el.innerHTML=h;el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')};
+ const W=['web apps','AI automations','dashboards','business websites'],M=[['AI draft ready','Waiting for approval'],['Reply approved','Sent by a person'],['CRM updated','Follow-up booked'],['New lead','From the website form']];let a=0,m=0;
+ setInterval(()=>swap($('rot'),W[a=(a+1)%W.length]),2400);setInterval(()=>{const x=M[m=(m+1)%M.length];swap($('toast'),`<b>${x[0]}</b><span>${x[1]}</span>`)},3000);
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,f=n%1?2:0,t0=performance.now();const go=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=(n*(1-(1-k)**3)).toFixed(f)+el.dataset.a;if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)}));A('[data-n]').forEach(e=>co.observe(e));
+}
+
+/* lead demo: plays by itself until someone touches it */
+const L=[
+ {n:'Grace M.',src:'Website form',q:'Hi, do you have any dental check-up slots this Saturday? It’s for me and my son.',d:['Hi Grace, thanks for reaching out. We can see you both on Saturday. Would 10:00 or 11:30 suit you better? I’ll hold both slots until this evening.','Hi Grace, yes, Saturday works for you both. 10:00 or 11:30?'],tag:'Check-up for two'},
+ {n:'Daniel K.',src:'WhatsApp',q:'How much are beginner golf lessons? I’ve never held a club.',d:['Hi Daniel, you’re in the right place, most of our beginners start from zero. Clubs are provided. Shall I send the price list and this week’s open lesson times?','Hi Daniel, beginners are welcome and clubs are provided. Want prices and this week’s times?'],tag:'Beginner lessons'},
+ {n:'Amina S.',src:'Instagram',q:'My daughter is 8 and wants to learn piano. Do you teach kids?',d:['Hi Amina, we do, and 8 is a lovely age to start. We can offer her a trial lesson first so she can meet the teacher. Is a weekday afternoon or a Saturday easier?','Hi Amina, yes we do. Would she like a trial lesson on a weekday or a Saturday?'],tag:'Piano, age 8'}];
+const Q=['Lead comes in','AI drafts reply','You approve','CRM updated'];
+let i=0,v=0,step=2,done=[],timer=0,wait=0,auto=!calm,vis=false;
+const follow=()=>{const d=new Date();d.setDate(d.getDate()+2);return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})};
+function draw(){
+ const l=L[i];$('steps').innerHTML=Q.map((s,k)=>`<li class="${k<=step?'on':''} ${k===step?'now':''}"><i></i>${s}</li>`).join('');
+ $('body').innerHTML=step<3?`<div class="msg"><b>${l.n} on ${l.src}</b>${l.q}</div>`+(step?`<div class="msg ai"><b>${step===1?'AI is drafting…':'AI draft, not sent yet'}</b><span id="dr">${step===1?'&nbsp;':l.d[v]}</span></div>`:''):`<ul class="crm">${done.slice(0,3).map((x,k)=>`<li class="${k?'':'new swap'}"><b>${L[x].n}</b><em>${k?'Contacted':'Just updated'}</em><span>${L[x].tag}. Reply approved, follow-up ${follow()}</span></li>`).join('')}</ul>`;
+ $('btns').innerHTML=step===2?`<button class="ok" id="ok">Approve reply</button><button id="alt">${v?'Make it warmer':'Make it shorter'}</button>`:step===3?'<button class="ok" id="next">Bring in the next lead</button>':'';
+ clearTimeout(wait);if(auto&&vis&&step>1)wait=setTimeout(()=>step===2?ok():next(),step===2?4200:3000);
+}
+function ok(){done.unshift(i);step=3;draw()}
+function next(){clearInterval(timer);i=(i+1)%L.length;v=0;if(calm){step=2;return draw()}step=0;draw();setTimeout(()=>{step=1;draw();setTimeout(()=>{const t=L[i].d[0],el=$('dr');let k=0;timer=setInterval(()=>{k+=3;el.textContent=t.slice(0,k);if(k>=t.length){clearInterval(timer);step=2;draw()}},28)},450)},900)}
+const stop=()=>{auto=false;clearTimeout(wait);$('body').setAttribute('aria-live','polite')};
+$('demo').addEventListener('pointerdown',stop);$('demo').addEventListener('keydown',stop);$('demo').addEventListener('focusin',stop);
+$('btns').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stop();if(b.id==='ok'){ok();$('next').focus({preventScroll:true})}else if(b.id==='alt'){v=1-v;draw();$('alt').focus({preventScroll:true})}else next()});
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(!vis)clearTimeout(wait);else if(auto&&step>1)draw()},{threshold:.5}).observe($('demo'));
+draw();
+
+/* contact */
+const compose=()=>{const n=$('f-name').value.trim(),t=$('f-need').value,m=$('f-msg').value.trim(),e=encodeURIComponent,body=`Hi Peter,\n\n${m||'I saw your portfolio and would like to talk.'}${n?'\n\n'+n:''}`;
+ $('gm').href=`https://mail.google.com/mail/?view=cm&to=emperorpeter733@gmail.com&su=${e(t+(n?' from '+n:''))}&body=${e(body)}`;$('wa').href=`https://wa.me/2348051730626?text=${e(t+'\n\n'+body)}`};
+$('form').addEventListener('input',compose);$('form').addEventListener('change',compose);$('form').addEventListener('submit',e=>e.preventDefault());compose();
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('emperorpeter733@gmail.com');b.textContent='Copied'}catch(_){b.textContent='Select it to copy'}setTimeout(()=>b.textContent='Copy',2200)});
+}
+
+</script>
+</body></html>
