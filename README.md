@@ -4,6 +4,8 @@ Portfolio of a full-stack developer and AI automation engineer in Ibadan, Nigeri
 
 Built with plain HTML, CSS and JavaScript. There is no build step.
 
+Live site: https://peter-ayoola-portfolio.vercel.app/
+
 ## Run it
 
 Open `index.html` in a browser, or serve the folder:
