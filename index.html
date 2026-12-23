@@ -70,7 +70,7 @@ header .hire{min-height:42px;padding:0 20px;background:#fff;color:var(--ink);fon
 .pj{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(48px,6vw,84px)}
 .pj:nth-child(even)>:first-child{order:2}.pj:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.75fr)}
 .pj h3{font-size:clamp(25px,2.7vw,36px)}.pj p{margin:12px 0 18px;color:var(--mut)}.pj .kind{font-weight:700;color:var(--v);font-size:15px;margin:0 0 6px}.pj .go{margin-top:12px}
-.all{margin-top:64px;text-align:center}
+.shot.fit img{height:100%;min-height:0;object-fit:contain;object-position:50% 50%;padding:2.5%}.wfs{margin-top:clamp(56px,7vw,96px)}.dark .pj p{color:var(--soft)}.dark .pj .kind{color:var(--pale)}.dark .shot,.dark .panel{box-shadow:0 0 0 1px #362c6b}.all{margin-top:64px;text-align:center}
 .panel{border-radius:18px;background:linear-gradient(110deg,var(--navy) 0 16%,#24176b 16% 24%,var(--navy) 24% 30%,#5a1fd1 30% 74%,#7d3cf5 74%);color:#fff;aspect-ratio:16/10;display:grid;place-content:center;gap:0;padding:20px;overflow:hidden;box-shadow:0 20px 50px #0f083326}
 .fl{display:grid;gap:clamp(8px,1.3vw,18px);width:min(400px,62vw)}.fl li{position:relative;background:var(--navy);border-radius:12px;padding:clamp(8px,1.35vw,19px) 20px;font-weight:700;font-size:clamp(15px,1.35vw,19px);text-align:center;line-height:1.3}
 .panel li+li::before{content:"";position:absolute;left:50%;top:calc(-1*clamp(8px,1.3vw,18px));width:3px;margin-left:-1px;height:clamp(8px,1.3vw,18px);background:#fff}.row .fl{width:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.row .fl li{display:grid;place-content:center;min-height:78px;padding:10px;font-size:15.5px;background:#2a1f66}
@@ -148,6 +148,7 @@ dialog{width:min(980px,94vw);max-height:90vh;padding:0;border:0;border-radius:18
 <section class="band dark" id="automation" data-nav="automation"><div class="in">
  <div class="au"><div><h2>Automation that waits for a human yes</h2><p class="lead">The software does the copying, sorting and first drafts. Before a customer reads it, a person approves it. Try it: press Approve and watch the CRM update.</p></div>
  <div class="demo" id="demo"><div><strong>Lead follow-up</strong><small>Demo with sample leads and prepared replies</small></div><ul class="steps" id="steps"></ul><div id="body"></div><div class="bt" id="btns"></div></div></div>
+ <div class="wfs"><h2>Inside the workflows</h2><p class="lead">Screenshots of automations I built in n8n and Make.com. Press one to see it full size.</p><div id="wf"></div><div class="all"><a class="btn" href="#projects" data-kind="Automation">See all automations</a></div></div>
  <ul class="jobs" id="jobs"></ul>
 </div></section>
 
@@ -207,14 +208,22 @@ const P=[
 {n:'Music school CRM sync',k:'Automation',d:'Two CRMs kept matching in both directions, including the custom fields their built-in integration missed.',t:['HubSpot','Monday.com','Zapier'],flow:['HubSpot','Fields matched','Monday.com','Both agree'],job:1},
 {n:'Inventory management system',k:'App',d:'My final-year project. Staff scan a barcode or QR code to find or sell a product. Admins manage stock, staff and transactions, with charts, activity logs and chat.',t:['React','Node.js','Express','MySQL','Socket.IO'],img:'inv',sel:1},
 {n:'CRM tools for AI assistants',k:'Automation',d:'Custom MCP servers for GoHighLevel and HubSpot, so an AI assistant can read and update CRM data through each platform’s API.',t:['MCP servers','GoHighLevel','HubSpot','REST APIs'],flow:['You ask','AI assistant','MCP server','CRM updated']},
+{n:'AI video ad pipeline',k:'Automation',d:'Upload files and it researches the images, writes several hooks and scripts, scores them and picks the best. It then starts the video job, checks on it every five minutes, and emails the result or the error.',t:['n8n','OpenRouter','HTTP APIs','Gmail','Google Sheets'],img:'wf_videoads',fit:'#0b1a24',wf:1},
+{n:'Facebook leads to CRM',k:'Automation',d:'Each new Facebook lead is checked against the CRM, then sorted into existing contact, company or private individual. Every path ends with an opportunity created for the sales team.',t:['Make.com','Facebook Lead Ads','REST APIs','JSON'],img:'wf_fbleads',fit:'#f8f8f8',wf:1},
+{n:'Lead form sorting with AI',k:'Automation',d:'A form submission is read by AI and turned into clean data. A router then sends it down one of four paths that create and update GoHighLevel contacts, and AI-written emails go out through Gmail.',t:['Make.com','OpenAI API','GoHighLevel','Webhooks','Gmail'],img:'wf_leadform',fit:'#f8f8f8'},
+{n:'Prospect company research',k:'Automation',d:'Researches a company on the web and reads its own website, then writes both reports into Google Sheets.',t:['n8n','Perplexity','Firecrawl','OpenRouter','Google Sheets'],img:'wf_prospect',fit:'#1c1350'},
+{n:'YouTube content research',k:'Automation',d:'Collects a channel’s videos, separates long videos from shorts, and has AI study the titles, images and transcripts. The findings are saved to Google Sheets.',t:['n8n','Apify','OpenAI API','OpenRouter','Google Sheets'],img:'wf_youtube',fit:'#1c1350'},
+{n:'SEO keyword research',k:'Automation',d:'Add a keyword to a sheet and it fetches live Google results, keyword ideas and suggestions, each saved to its own tab. A second flow clears the old results for a fresh run.',t:['n8n','DataForSEO','Google Sheets'],img:'wf_keywords',fit:'#1c1350'},
+{n:'Task intake and confirmation',k:'Automation',d:'Checks each task sent in, logs it to a sheet, and sends a different email for urgent and normal requests.',t:['n8n','Webhooks','Gmail','Google Sheets'],img:'wf_intake',fit:'#2d2d2d'},
 {n:'Camera control dashboard',k:'App',d:'A prototype control room for GoPro cameras: live preview, recording, frame rate settings, a video library, and a streaming page for YouTube and Twitch.',t:['React','Material UI','Node.js','Socket.IO'],img:'goprocam',gh:G+'gopro'},
 {n:'Outbound AI voice agent',k:'Automation',d:'An AI caller that rings leads, follows a script and works out who is worth a follow-up.',t:['Vapi','AI agents'],flow:['Lead list','AI calls','Script followed','Lead qualified']},
 {n:'Online voting system',k:'App',d:'Admins set up elections, posts and candidates. Voters register, sign in, cast a vote and see the results.',t:['React','Tailwind CSS'],img:'vote',gh:G+'VotingSystem'},
 {n:'WhatsApp replies restored',k:'Automation',d:'Found and fixed a broken webhook on a client’s own n8n server, bringing automated replies and the workflows behind them back.',t:['WhatsApp Cloud API','n8n','Webhooks'],flow:['WhatsApp','Webhook','n8n','Reply sent']}];
 const S={Languages:['JavaScript','TypeScript','Python','SQL','HTML','CSS'],'Front end':['React','Next.js','Vue.js','Tailwind CSS','Material UI'],'Back end':['Node.js','Express','PHP','REST APIs','Webhooks','Socket.IO'],'Data and cloud':['Supabase','PostgreSQL','MySQL','AWS','Vercel','Git'],AI:['OpenAI API','Claude API','AI agents','Vapi','MCP servers'],Automation:['n8n','Make.com','Zapier','GoHighLevel','HubSpot','Monday.com','ActiveCampaign','Zoho','WhatsApp Cloud API']};
 const fl=p=>`<ol class="fl">${p.flow.map(x=>`<li>${x}</li>`).join('')}</ol>`,chips=p=>`<div class="chips">${p.t.map(x=>`<span>${x}</span>`).join('')}</div>`;
-const card=p=>`<article class="pj">${p.img?`<button class="shot ${p.tall?'tall':''}" data-z="img/${p.img}.webp" data-t="${p.n}" aria-label="See ${p.n} full size"><img src="img/${p.img}.webp" loading="lazy" alt="${p.n} screenshot"><em>View full size</em></button>`:`<div class="panel">${fl(p)}</div>`}
+const card=p=>`<article class="pj">${p.img?`<button class="shot ${p.tall?'tall':''} ${p.fit?'fit':''}" ${p.fit?`style="background:${p.fit}"`:''} data-z="img/${p.img}.webp" data-t="${p.n}" aria-label="See ${p.n} full size"><img src="img/${p.img}.webp" loading="lazy" alt="${p.n} screenshot"><em>View full size</em></button>`:`<div class="panel">${fl(p)}</div>`}
 <div><p class="kind">${p.k}</p><h3>${p.n}</h3><p>${p.d}</p>${chips(p)}${p.live||p.gh?`<div class="go">${p.live?`<a href="${p.live}" aria-label="${p.n}: live site">Live site</a>`:''}${p.gh?`<a href="${p.gh}" aria-label="${p.n}: GitHub">GitHub</a>`:''}</div>`:''}</div></article>`;
+$('wf').innerHTML=P.filter(p=>p.wf).map(card).join('');
 $('sel').innerHTML=P.filter(p=>p.sel).map(card).join('');
 $('jobs').innerHTML=P.filter(p=>p.job).map(p=>`<li class="row"><div><h3>${p.n}</h3><p>${p.d}</p>${chips(p)}</div>${fl(p)}</li>`).join('');
 $('st').innerHTML=Object.entries(S).map(([k,v])=>`<div><h3>${k}</h3><div class="chips">${v.map(x=>P.some(p=>p.t.includes(x))?`<button data-tool="${x}">${x}</button>`:`<span>${x}</span>`).join('')}</div></div>`).join('');
@@ -251,7 +260,7 @@ function route(){
  if(pr)scrollTo({top:0,behavior:'instant'});else if(was)($(id)||$('home')).scrollIntoView({behavior:'instant'});
  spy();
 }
-addEventListener('hashchange',route);addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
+document.addEventListener('click',e=>{const a=e.target.closest('[data-kind]');if(a){kind=a.dataset.kind;tool='';list()}});addEventListener('hashchange',route);addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();if(a.hash==='#projects'){kind='All';tool='';list();scrollTo({top:0})}else $(a.hash.slice(1))?.scrollIntoView()}});
 $('home').style.scrollMarginTop='200px';list();route();reveal($('v-home'));pan($('v-home'));
 

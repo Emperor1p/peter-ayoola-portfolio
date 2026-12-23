@@ -24,6 +24,8 @@ Projects are in the `P` list in the script at the bottom of `index.html`. Copy o
 | `t` | Tools used |
 | `img` | Picture name in `img/`, without `.webp` |
 | `tall` | `1` if the picture is a full-length page that should scroll |
+| `fit` | Background colour, for a picture that must be shown whole |
+| `wf` | `1` to show it under "Inside the workflows" |
 | `flow` | Steps to show when there is no picture |
 | `live`, `gh` | Live site and GitHub links |
 | `sel`, `job` | `1` to also show it on the home page |
